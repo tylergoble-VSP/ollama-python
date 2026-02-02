@@ -1,0 +1,435 @@
+{
+  "timestamp": "2026-02-02T00:47:48.884142",
+  "results": {
+    "68511862437__6AADD3E5-1E67-4649-8874-B724EC6AA190.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "City street with historic and modern buildings",
+      "reasoning_en": "The scene depicts a fully developed urban street where all fa\u00e7ades are completed and no construction equipment, material stockpiles, or crew activity are present. There are no temporary safety barriers, signage, or disturbance indicators that would suggest ongoing work. Therefore, the site is classified as non\u2011construction.",
+      "reasoning_es": "La escena muestra una calle urbana completamente terminada, con todas las fachadas finalizadas y sin presencia de maquinaria de obra, materiales almacenados ni actividad de personal. No se observan barreras temporales, se\u00f1alizaci\u00f3n de obra ni indicadores de disturbios que indiquen trabajos en curso. Por lo tanto, el sitio se clasifica como no construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: City street scene with historic and modern buildings\nCONFIDENCE: 95%\nREASONING: The image shows a completed urban street with finished buildings, no construction activity, materials, or workers visible, and no signs of ongoing or recent construction work.",
+      "refined_reasoning": "The scene depicts a fully developed urban street where all fa\u00e7ades are completed and no construction equipment, material stockpiles, or crew activity are present. There are no temporary safety barriers, signage, or disturbance indicators that would suggest ongoing work. Therefore, the site is classified as non\u2011construction."
+    },
+    "IMG_0109.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Room under renovation (drywall, exposed ceiling, building materials)",
+      "reasoning_en": "The image shows an interior space with drywall panels in the process of installation, an exposed ceiling framework, and assorted construction materials laid out on the floor. These elements are definitive indicators of an active renovation phase, confirming that the area is a construction site. Supervisors should treat this zone as a live work area and enforce appropriate safety protocols.",
+      "reasoning_es": "La imagen muestra un espacio interior con paneles de tablaroca en proceso de instalaci\u00f3n, la estructura del techo expuesta y diversos materiales de obra distribuidos en el suelo. Estos elementos son indicadores definitivos de una fase de remodelaci\u00f3n activa, confirmando que el \u00e1rea es un sitio de construcci\u00f3n. Los supervisores deben considerar esta zona como un \u00e1rea de trabajo activa y aplicar los protocolos de seguridad correspondientes.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Construction site showing a room under renovation with drywall, exposed ceiling, and building materials\nCONFIDENCE: 95%\nREASONING: The background displays unfinished construction elements like drywall, exposed wooden ceiling planks, and building materials, indicating an active renovation project. The presence of these features confirms it is a construction-related site.",
+      "refined_reasoning": "The image shows an interior space with drywall panels in the process of installation, an exposed ceiling framework, and assorted construction materials laid out on the floor. These elements are definitive indicators of an active renovation phase, confirming that the area is a construction site. Supervisors should treat this zone as a live work area and enforce appropriate safety protocols."
+    },
+    "IMG_0437.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Staged meeting/photoshoot, no construction activity",
+      "reasoning_en": "The visual inspection confirms a fully finished space with no construction materials, equipment, or work\u2011in\u2011progress evident. All occupants are engaged in a meeting or photoshoot, indicating that the area is not an active job site and no construction supervision is required at this time.",
+      "reasoning_es": "La inspecci\u00f3n visual confirma un espacio completamente terminado, sin materiales de construcci\u00f3n, equipos ni trabajos en curso visibles. Todos los presentes est\u00e1n participando en una reuni\u00f3n o sesi\u00f3n fotogr\u00e1fica, lo que indica que el \u00e1rea no es un sitio de obra activo y no se requiere supervisi\u00f3n de construcci\u00f3n en este momento.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged room with people in a meeting or photoshoot, no visible construction work\nCONFIDENCE: 95%\nREASONING: The image shows a finished room with no construction materials, tools, or work in progress; people are engaged in a meeting or filming activity, not construction tasks.",
+      "refined_reasoning": "The visual inspection confirms a fully finished space with no construction materials, equipment, or work\u2011in\u2011progress evident. All occupants are engaged in a meeting or photoshoot, indicating that the area is not an active job site and no construction supervision is required at this time."
+    },
+    "IMG_1372.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Kitchen renovation with exposed framing, debris, and worker activity",
+      "reasoning_en": "The image clearly depicts an active kitchen renovation, showing exposed wooden studs, demolition debris, and a worker operating a hammer. These elements confirm ongoing construction work and indicate that safety and site organization measures should be enforced.",
+      "reasoning_es": "La foto muestra claramente una renovaci\u00f3n de cocina en curso, con estructuras de madera expuestas, escombros de demolici\u00f3n y un operario usando un martillo. Estos elementos confirman la presencia de trabajo de construcci\u00f3n activo y se\u00f1alan la necesidad de aplicar medidas de seguridad y mantener la organizaci\u00f3n del sitio.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Renovation work in a kitchen with exposed wooden framing, construction debris, and a worker using tools\nCONFIDENCE: 95%\nREASONING: The image shows active construction elements including exposed framing, demolition debris, a worker with a hammer, and a partially renovated kitchen space, all indicative of a construction/renovation project.",
+      "refined_reasoning": "The image clearly depicts an active kitchen renovation, showing exposed wooden studs, demolition debris, and a worker operating a hammer. These elements confirm ongoing construction work and indicate that safety and site organization measures should be enforced."
+    },
+    "IMG_1470.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Renovation project with active painting work",
+      "reasoning_en": "The image depicts two workers wearing paint\u2011covered attire, a ladder, and multiple paint cans, indicating that painting operations are underway. Visible partially painted walls, protected surfaces with plastic sheeting, and construction tools confirm that active renovation work is in progress.",
+      "reasoning_es": "La foto muestra a dos operarios con ropa cubierta de pintura, una escalera y varios envases de pintura, lo que indica que las labores de pintado est\u00e1n en curso. Se observan paredes parcialmente pintadas, superficies protegidas con l\u00e1minas pl\u00e1sticas y herramientas de obra, lo que confirma que se est\u00e1 realizando una remodelaci\u00f3n activa.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Renovation project with active painting work\nCONFIDENCE: 95%\nREASONING: The image shows two people covered in paint, construction tools (ladder, paint cans), partially painted walls, and protected surfaces (plastic sheeting), all indicating active renovation work.",
+      "refined_reasoning": "The image depicts two workers wearing paint\u2011covered attire, a ladder, and multiple paint cans, indicating that painting operations are underway. Visible partially painted walls, protected surfaces with plastic sheeting, and construction tools confirm that active renovation work is in progress."
+    },
+    "IMG_1471.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Home renovation \u2013 painting",
+      "reasoning_en": "The scene displays active interior painting, evidenced by paint cans, rollers, a ladder, and plastic sheeting protecting floors and fixtures. Partial coverage on the wall and exposed cabinetry indicate the work is in progress. Safety measures such as surface protection are in place, confirming a renovation task.",
+      "reasoning_es": "La escena muestra pintura interior en curso, evidenciada por latas de pintura, rodillos, una escalera y l\u00e1minas pl\u00e1sticas que protegen suelos y elementos. La cobertura parcial en la pared y los gabinetes expuestos indican que el trabajo est\u00e1 en progreso. Se observan medidas de seguridad como la protecci\u00f3n de superficies, confirmando una tarea de remodelaci\u00f3n.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Home renovation (painting work in progress with tools and protected surfaces)\nCONFIDENCE: 95%\nREASONING: The image shows visible paint splatters on people, paint cans, a ladder, and protected surfaces (plastic sheeting), all indicating active painting/renovation work. The partially painted wall and unfinished cabinetry confirm a construction/renovation context.",
+      "refined_reasoning": "The scene displays active interior painting, evidenced by paint cans, rollers, a ladder, and plastic sheeting protecting floors and fixtures. Partial coverage on the wall and exposed cabinetry indicate the work is in progress. Safety measures such as surface protection are in place, confirming a renovation task."
+    },
+    "IMG_1995.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "A couple in wedding attire posing in an ornate building interior",
+      "reasoning_en": "The photograph shows a wedding portrait set within a decorative interior, with no visible construction activities, materials, equipment, or personnel engaged in building work. As such, there are no safety concerns or site management actions required from a construction standpoint.",
+      "reasoning_es": "La foto muestra un retrato de boda dentro de un interior decorado, sin evidencia de actividades de construcci\u00f3n, materiales, equipos ni personal trabajando en obra. Por lo tanto, no existen riesgos de seguridad ni acciones de gesti\u00f3n de obra que deban considerarse desde la supervisi\u00f3n de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A couple in wedding attire posing in an ornate building interior\nCONFIDENCE: 100%\nREASONING: The image depicts a wedding scene with no construction work, materials, or tools present, and it is a personal portrait photo.",
+      "refined_reasoning": "The photograph shows a wedding portrait set within a decorative interior, with no visible construction activities, materials, equipment, or personnel engaged in building work. As such, there are no safety concerns or site management actions required from a construction standpoint."
+    },
+    "IMG_3503.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Personal photo (selfie) of a scenic coastal town and harbor",
+      "reasoning_en": "The image shows two persons posing for a selfie with a coastal town and harbor in the background. No construction equipment, personnel, materials, or active work zones are visible, so the scene does not represent a construction site.",
+      "reasoning_es": "La foto muestra a dos personas tomando una selfie con el paisaje de un pueblo costero y su puerto al fondo. No se observan equipos de obra, operarios, materiales ni zonas de trabajo activo, por lo que la escena no corresponde a un sitio de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (selfie) of a scenic coastal town and harbor\nCONFIDENCE: 100%\nREASONING: The image shows two people posing for a selfie with a coastal landscape, buildings, and harbor in the background; there are no construction elements, activities, or sites present.",
+      "refined_reasoning": "The image shows two persons posing for a selfie with a coastal town and harbor in the background. No construction equipment, personnel, materials, or active work zones are visible, so the scene does not represent a construction site."
+    },
+    "IMG_3622.PNG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Staged/decorated living space with no construction activity",
+      "reasoning_en": "The photograph depicts a fully finished interior that is fully furnished and decorated, with no visible construction materials, equipment, or ongoing work. All surfaces are clean, and the room appears ready for occupancy, which aligns with the criteria for a non\u2011construction environment. Therefore, no construction activity is present.",
+      "reasoning_es": "La fotograf\u00eda muestra un interior totalmente terminado, amueblado y decorado, sin materiales de obra, equipos ni trabajos en curso visibles. Todas las superficies est\u00e1n limpias y la habitaci\u00f3n est\u00e1 lista para su ocupaci\u00f3n, cumpliendo con los criterios de un entorno sin actividad de construcci\u00f3n. Por lo tanto, no se detecta actividad constructiva.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged/decorated living space with no construction activity\nCONFIDENCE: 100%\nREASONING: The image shows a fully finished, decorated room with no visible construction work, materials, or tools, matching the \"NOT construction-related\" criteria for staged/decorated rooms.",
+      "refined_reasoning": "The photograph depicts a fully finished interior that is fully furnished and decorated, with no visible construction materials, equipment, or ongoing work. All surfaces are clean, and the room appears ready for occupancy, which aligns with the criteria for a non\u2011construction environment. Therefore, no construction activity is present."
+    },
+    "IMG_3624.PNG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo (selfie/portrait) in a finished architectural space",
+      "reasoning_en": "The image depicts a person standing or posing inside a completed building interior with finished finishes, furnishings, and no visible construction activities, tools, or material stockpiles. Such scenes fall under the \u201cpersonal photos\u201d exclusion, indicating that no construction work is taking place and the site is in operational use.",
+      "reasoning_es": "La foto muestra a una persona posando dentro de un interior de edificio terminado, con acabados y mobiliario finalizados y sin herramientas, equipos o materiales de construcci\u00f3n visibles. Este tipo de im\u00e1genes corresponde a la categor\u00eda de \u201cfotos personales\u201d, lo que indica que no hay obra en curso y el espacio est\u00e1 en uso operativo.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (selfie/portrait) in a finished architectural space\nCONFIDENCE: 95%\nREASONING: The image shows a person posing for a photo in a completed, decorative structure with no visible construction work, tools, or materials, fitting the \"personal photos\" exclusion category.",
+      "refined_reasoning": "The image depicts a person standing or posing inside a completed building interior with finished finishes, furnishings, and no visible construction activities, tools, or material stockpiles. Such scenes fall under the \u201cpersonal photos\u201d exclusion, indicating that no construction work is taking place and the site is in operational use."
+    },
+    "IMG_4011.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Renovation site with unfinished drywall",
+      "reasoning_en": "The image shows an active renovation environment, featuring exposed framing, partially installed drywall, and a range of construction tools positioned for ongoing work. Personnel are present and appear to be engaged in tasks, confirming that the area is an operational construction site. Supervisors should continue to monitor safety protocols and work progress.",
+      "reasoning_es": "La foto muestra un entorno de remodelaci\u00f3n activo, con estructuras expuestas, tablaroca parcialmente instalada y diversas herramientas de obra listas para su uso. Hay personal presente y parecen estar realizando labores, lo que confirma que el \u00e1rea es un sitio de construcci\u00f3n en funcionamiento. Los supervisores deben seguir vigilando los protocolos de seguridad y el avance de los trabajos.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Construction site with unfinished drywall, tools, and people in a renovation project\nCONFIDENCE: 95%\nREASONING: The image shows an unfinished room with drywall, construction tools, and structural elements, indicating active renovation work. The setting meets the criteria for a construction site.",
+      "refined_reasoning": "The image shows an active renovation environment, featuring exposed framing, partially installed drywall, and a range of construction tools positioned for ongoing work. Personnel are present and appear to be engaged in tasks, confirming that the area is an operational construction site. Supervisors should continue to monitor safety protocols and work progress."
+    },
+    "IMG_4661.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Staged/Decorated Room \u2013 No Construction",
+      "reasoning_en": "The photograph shows a fully finished, furnished bedroom with no signs of ongoing construction activity. There are no tools, building materials, or workers visible, indicating the space is staged for presentation rather than an active job site.",
+      "reasoning_es": "La fotograf\u00eda muestra una habitaci\u00f3n dormitorio completamente terminada y amueblada, sin indicios de actividad de construcci\u00f3n en curso. No se observan herramientas, materiales de obra ni personal, lo que indica que el espacio est\u00e1 preparado para exhibici\u00f3n y no constituye una obra activa.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged/decorated room with no visible construction work\nCONFIDENCE: 95%\nREASONING: The image shows a fully finished, furnished bedroom with no signs of active construction, materials, tools, or workers. It appears to be a staged interior space, which falls under the \"not construction-related\" category per the guidelines.",
+      "refined_reasoning": "The photograph shows a fully finished, furnished bedroom with no signs of ongoing construction activity. There are no tools, building materials, or workers visible, indicating the space is staged for presentation rather than an active job site."
+    },
+    "IMG_4665.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Staged interior living/dining space with finished furniture and decor",
+      "reasoning_en": "The photograph depicts a fully furnished living/dining area with completed finishes, decorative elements, and no visible construction materials, tools, or work zones. All surfaces appear final, indicating that the space is staged rather than an active job site.",
+      "reasoning_es": "La foto muestra una zona de estar/comedor totalmente amueblada, con acabados terminados, elementos decorativos y sin materiales de construcci\u00f3n, herramientas ni \u00e1reas de trabajo visibles. Todas las superficies aparecen finales, lo que indica que el espacio est\u00e1 escenificado y no es una obra activa.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged interior living/dining space with finished furniture and decor\nCONFIDENCE: 95%\nREASONING: The image shows a fully completed, decorated room with no visible construction work, materials, or signs of active/renovation projects, matching the \"not construction-related\" criteria of staged/decorated rooms.",
+      "refined_reasoning": "The photograph depicts a fully furnished living/dining area with completed finishes, decorative elements, and no visible construction materials, tools, or work zones. All surfaces appear final, indicating that the space is staged rather than an active job site."
+    },
+    "IMG_4669.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Finished residential building exterior \u2013 no construction activity observed",
+      "reasoning_en": "The photograph depicts a completed residential structure with all exterior finishes installed and no construction materials, equipment, or personnel present. The absence of active work zones, staging areas, or ongoing trades indicates the property is fully finished and not a current construction site.",
+      "reasoning_es": "La fotograf\u00eda muestra una vivienda residencial terminada, con todos los acabados exteriores instalados y sin materiales de obra, equipos ni personal de construcci\u00f3n visibles. La falta de zonas de trabajo activas, \u00e1reas de almacenamiento o actividades de oficios indica que la propiedad est\u00e1 completamente finalizada y no es una obra en curso.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Finished residential building exterior with no visible construction activity\nCONFIDENCE: 95%\nREASONING: The image shows a fully completed modern house with no construction materials, tools, workers, or ongoing work visible, indicating it is a finished property rather than a construction site.",
+      "refined_reasoning": "The photograph depicts a completed residential structure with all exterior finishes installed and no construction materials, equipment, or personnel present. The absence of active work zones, staging areas, or ongoing trades indicates the property is fully finished and not a current construction site."
+    },
+    "IMG_4678.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Staged or finished home office \u2013 no construction",
+      "reasoning_en": "The area is fully furnished and shows completed interior finishes, with furniture, d\u00e9cor, and lighting in place. There are no visible construction materials, tools, or work zones, confirming that the space is staged or finished and not an active construction site.",
+      "reasoning_es": "El \u00e1rea est\u00e1 completamente amueblada y muestra acabados interiores terminados, con mobiliario, decoraci\u00f3n e iluminaci\u00f3n instalados. No se observan materiales de obra, herramientas ni zonas de trabajo, lo que confirma que el espacio est\u00e1 acondicionado o terminado y no es una zona de construcci\u00f3n activa.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged or finished home office with no visible construction work\nCONFIDENCE: 100%\nREASONING: The image shows a fully furnished and decorated room with no signs of active construction, materials, tools, or ongoing work, fitting the \"NOT construction-related\" criteria.",
+      "refined_reasoning": "The area is fully furnished and shows completed interior finishes, with furniture, d\u00e9cor, and lighting in place. There are no visible construction materials, tools, or work zones, confirming that the space is staged or finished and not an active construction site."
+    },
+    "IMG_4681.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Staged/decorated room \u2013 no construction",
+      "reasoning_en": "The photograph shows a fully furnished interior with finished surfaces and decorative staging. No construction elements such as framing, concrete, scaffolding, tools, or material stock are visible, indicating that no building work is underway. Consequently, the scene is classified as non\u2011construction.",
+      "reasoning_es": "La fotograf\u00eda muestra un interior completamente amueblado con superficies terminadas y ambientaci\u00f3n decorativa. No se observan elementos de obra, como estructuras, hormig\u00f3n, andamios, herramientas o material de construcci\u00f3n, lo que indica que no hay trabajos en curso. Por lo tanto, la escena se clasifica como no relacionada con la construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged/decorated room with no visible construction work\nCONFIDENCE: 100%\nREASONING: The image shows a fully furnished and decorated room with no signs of construction work, materials, or tools, matching the \"NOT construction-related\" criteria for staged/decorated rooms.",
+      "refined_reasoning": "The photograph shows a fully furnished interior with finished surfaces and decorative staging. No construction elements such as framing, concrete, scaffolding, tools, or material stock are visible, indicating that no building work is underway. Consequently, the scene is classified as non\u2011construction."
+    },
+    "IMG_4682.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Staged/decorated room with no visible construction work",
+      "reasoning_en": "The photograph depicts a fully furnished bedroom, showing completed finishes, furniture, and d\u00e9cor with no evidence of construction activities such as tools, material stockpiles, or unfinished surfaces. All visual cues align with a staged environment rather than an active work site, confirming that no construction work is occurring.",
+      "reasoning_es": "La fotograf\u00eda muestra un dormitorio completamente amueblado, con acabados, muebles y decoraci\u00f3n terminados y sin indicios de actividades de construcci\u00f3n como herramientas, materiales o superficies sin terminar. Todos los indicios visuales corresponden a un ambiente escenificado, no a una obra activa, confirmando que no hay trabajo de construcci\u00f3n presente.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged/decorated room with no visible construction work\nCONFIDENCE: 95%\nREASONING: The image shows a fully furnished and decorated bedroom with no signs of active construction, tools, materials, or unfinished work, aligning with the \"NOT construction-related\" criteria for staged rooms.",
+      "refined_reasoning": "The photograph depicts a fully furnished bedroom, showing completed finishes, furniture, and d\u00e9cor with no evidence of construction activities such as tools, material stockpiles, or unfinished surfaces. All visual cues align with a staged environment rather than an active work site, confirming that no construction work is occurring."
+    },
+    "IMG_4685.JPG": {
+      "is_construction": false,
+      "confidence": 99.0,
+      "category": "Staged/decorated living space (no construction)",
+      "reasoning_en": "The image presents a fully furnished residential room with complete d\u00e9cor and no visible construction elements such as materials, tools, safety barriers, or personnel. All surfaces appear finished and ready for occupancy, satisfying the definition of a staged, non\u2011construction space. Consequently, the scene is classified as not related to active construction work.",
+      "reasoning_es": "La imagen muestra una habitaci\u00f3n residencial completamente amueblada y decorada, sin elementos visibles de obra como materiales, herramientas, barreras de seguridad o personal de trabajo. Todas las superficies aparecen terminadas y listas para su ocupaci\u00f3n, cumpliendo con la definici\u00f3n de un espacio decorado sin actividad constructiva. Por lo tanto, la escena se clasifica como no relacionada con trabajos de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Staged/decorated living space with no visible construction work\nCONFIDENCE: 99%\nREASONING: The image shows a fully furnished and decorated room with no construction materials, tools, or signs of active work, matching the \"not construction-related\" criteria of a staged/decorated space.",
+      "refined_reasoning": "The image presents a fully furnished residential room with complete d\u00e9cor and no visible construction elements such as materials, tools, safety barriers, or personnel. All surfaces appear finished and ready for occupancy, satisfying the definition of a staged, non\u2011construction space. Consequently, the scene is classified as not related to active construction work."
+    },
+    "IMG_4758.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo \u2013 safety vest, non\u2011construction setting (outdoor patio)",
+      "reasoning_en": "The image depicts a completed structure with no active work, equipment, or materials present. The individual wearing a safety vest is situated on a patio with seating, indicating a leisure environment rather than a job site. Consequently, this scene does not constitute construction activity.",
+      "reasoning_es": "La foto muestra una edificaci\u00f3n terminada sin obra activa, herramientas ni materiales de construcci\u00f3n. La persona con chaleco de seguridad est\u00e1 en una terraza con mobiliario, lo que indica un entorno recreativo y no un sitio de trabajo. Por lo tanto, la escena no representa actividad de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo of an individual wearing a safety vest in a non-construction setting (outdoor patio area)\nCONFIDENCE: 95%\nREASONING: The image shows a completed building with no active construction work, tools, or materials; the safety vest is worn in a social/leisure context (patio with seating), not at a construction site.",
+      "refined_reasoning": "The image depicts a completed structure with no active work, equipment, or materials present. The individual wearing a safety vest is situated on a patio with seating, indicating a leisure environment rather than a job site. Consequently, this scene does not constitute construction activity."
+    },
+    "IMG_5634.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Residential construction \u2013 interior framing phase",
+      "reasoning_en": "The interior area reveals exposed structural framing, open joists, and a buildup of construction materials such as lumber, drywall panels, and tools. These conditions confirm that the building is in the framing stage of a residential project and that active work is ongoing.",
+      "reasoning_es": "El \u00e1rea interior muestra la estructura de armaz\u00f3n expuesta, vigas abiertas y una acumulaci\u00f3n de materiales de obra como madera, paneles de yeso y herramientas. Estas condiciones confirman que la vivienda se encuentra en la fase de armaz\u00f3n y que hay trabajo activo en el sitio.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Home under construction with exposed framing and materials\nCONFIDENCE: 95%\nREASONING: The image shows an unfinished interior space with exposed wooden framing, construction materials on the floor, and a partially completed structure, indicating active construction work. The presence of building elements and tools confirms it is a construction site.",
+      "refined_reasoning": "The interior area reveals exposed structural framing, open joists, and a buildup of construction materials such as lumber, drywall panels, and tools. These conditions confirm that the building is in the framing stage of a residential project and that active work is ongoing."
+    },
+    "IMG_6399.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo of two people in a finished kitchen",
+      "reasoning_en": "The image depicts a fully completed kitchen with no visible construction activities, materials, or tools present. Lighting, staging, and the presence of two occupants indicate a staged personal photograph rather than an active jobsite.",
+      "reasoning_es": "La imagen muestra una cocina terminada sin indicios de obra, materiales o herramientas de construcci\u00f3n. La iluminaci\u00f3n, la puesta en escena y la presencia de dos personas indican que se trata de una foto personal posada, no de un sitio de construcci\u00f3n activo.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo of two people in a finished kitchen\nCONFIDENCE: 95%\nREASONING: The image shows a fully completed kitchen with no signs of active construction, materials, or tools; it appears to be a posed personal photograph.",
+      "refined_reasoning": "The image depicts a fully completed kitchen with no visible construction activities, materials, or tools present. Lighting, staging, and the presence of two occupants indicate a staged personal photograph rather than an active jobsite."
+    },
+    "IMG_6512.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Landscape with lake, mountains, and a person on a dock",
+      "reasoning_en": "The image captures a natural setting comprising a lake, surrounding mountains, and a dock, with no visible construction activities, equipment, materials, or workers. Because there are no elements related to building or site work, the scene falls under the exclusion category for non\u2011construction landscapes.",
+      "reasoning_es": "La imagen muestra un entorno natural con un lago, monta\u00f1as circundantes y un muelle, sin actividades de construcci\u00f3n, equipos, materiales ni personal visible. Al no haber elementos vinculados a obras o trabajos de sitio, la escena se clasifica dentro de la categor\u00eda de exclusi\u00f3n de paisajes sin construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Landscape with lake, mountains, and a person on a dock\nCONFIDENCE: 100%\nREASONING: The image shows a natural landscape with water, mountains, and a dock, with no construction elements, tools, materials, or workers present. It fits the \"landscapes or scenery without construction\" exclusion category.",
+      "refined_reasoning": "The image captures a natural setting comprising a lake, surrounding mountains, and a dock, with no visible construction activities, equipment, materials, or workers. Because there are no elements related to building or site work, the scene falls under the exclusion category for non\u2011construction landscapes."
+    },
+    "IMG_6519.JPG": {
+      "is_construction": false,
+      "confidence": 99.0,
+      "category": "Landscape with a person",
+      "reasoning_en": "The image shows a natural lakeside setting with a single individual, surrounding rocks, water, and distant mountains. No construction equipment, materials, workers, or site preparation activities are present, indicating a non\u2011construction environment.",
+      "reasoning_es": "La imagen muestra un entorno natural a orilla del lago con una sola persona, rocas, agua y monta\u00f1as en el horizonte. No se observan equipos de obra, materiales, operarios ni actividades de preparaci\u00f3n de sitio, lo que indica un ambiente no constructivo.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Landscape with a person in a scenic outdoor setting\nCONFIDENCE: 99%\nREASONING: The photo shows a natural lakeside scene with a person, rocks, water, and distant mountains, with no construction activity, materials, or sites present. It aligns with \"landscapes or scenery without construction\" in the non-construction category.",
+      "refined_reasoning": "The image shows a natural lakeside setting with a single individual, surrounding rocks, water, and distant mountains. No construction equipment, materials, workers, or site preparation activities are present, indicating a non\u2011construction environment."
+    },
+    "IMG_6523.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Cobblestone street with shops and pedestrians",
+      "reasoning_en": "The scene shows a historic cobblestone street lined with commercial and residential buildings, active pedestrian traffic, and no visible construction equipment, materials, or site fencing. Consequently, there are no ongoing construction activities to monitor or coordinate.",
+      "reasoning_es": "La imagen muestra una calle empedrada hist\u00f3rica rodeada de edificios comerciales y residenciales, con tr\u00e1nsito peatonal activo y sin presencia visible de maquinaria, materiales o vallado de obra. Por lo tanto, no hay actividades de construcci\u00f3n en curso que requieran supervisi\u00f3n o coordinaci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A cobblestone street in a town with buildings, shops, and pedestrians\nCONFIDENCE: 100%\nREASONING: The image depicts a pedestrian street with historic buildings, shops, and people walking, with no visible construction work, materials, tools, or sites. It falls under the \"NOT construction-related\" category as it shows a regular town scene.",
+      "refined_reasoning": "The scene shows a historic cobblestone street lined with commercial and residential buildings, active pedestrian traffic, and no visible construction equipment, materials, or site fencing. Consequently, there are no ongoing construction activities to monitor or coordinate."
+    },
+    "IMG_6561.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "A personal photo of a person posing in front of the Eiffel Tower with a crowd of people in a public area",
+      "reasoning_en": "The image depicts the Eiffel Tower, a public tourist landmark, surrounded by pedestrians and a food stall. No construction equipment, materials, site preparation, or active work zones are visible, indicating that this is a leisure photograph rather than a construction activity. Therefore, it does not constitute construction content.",
+      "reasoning_es": "La foto muestra la Torre Eiffel, un monumento tur\u00edstico p\u00fablico, rodeado de peatones y un puesto de comida. No se observan equipos de obra, materiales, \u00e1reas de preparaci\u00f3n o zonas de trabajo activo, lo que indica que se trata de una fotograf\u00eda recreativa y no de una actividad de construcci\u00f3n. Por lo tanto, no corresponde a contenido de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A personal photo of a person posing in front of the Eiffel Tower with a crowd of people in a public area\nCONFIDENCE: 100%\nREASONING: The image shows a famous landmark (Eiffel Tower) with tourists, a food stand, and no visible construction work, materials, or activities, making it a personal photograph unrelated to construction.",
+      "refined_reasoning": "The image depicts the Eiffel Tower, a public tourist landmark, surrounded by pedestrians and a food stall. No construction equipment, materials, site preparation, or active work zones are visible, indicating that this is a leisure photograph rather than a construction activity. Therefore, it does not constitute construction content."
+    },
+    "IMG_6604.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Completed historic building exterior \u2013 no construction activity",
+      "reasoning_en": "The image shows a fully finished historic fa\u00e7ade with no visible construction equipment, materials, or personnel on site. All architectural elements appear static and intact, confirming that no building work is currently taking place.",
+      "reasoning_es": "La foto muestra una fachada hist\u00f3rica completamente terminada, sin equipos, materiales ni personal de obra visible en el sitio. Todos los elementos arquitect\u00f3nicos aparecen est\u00e1ticos e intactos, lo que confirma que no se est\u00e1 realizando ning\u00fan trabajo de construcci\u00f3n en este momento.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A completed historic building exterior with no construction activity\nCONFIDENCE: 100%\nREASONING: The image shows a finished architectural structure with no visible construction work, materials, tools, or workers, and the scene is a static view of a completed building.",
+      "refined_reasoning": "The image shows a fully finished historic fa\u00e7ade with no visible construction equipment, materials, or personnel on site. All architectural elements appear static and intact, confirming that no building work is currently taking place."
+    },
+    "IMG_6606.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Completed historic building facade \u2013 no construction activity",
+      "reasoning_en": "The photograph depicts a fully finished historic fa\u00e7ade with no presence of construction equipment, materials, personnel, or any signs of ongoing work. All architectural elements appear intact and preserved, indicating that the site is not currently undergoing building or renovation activities. No construction\u2011related safety or coordination measures are required at this time.",
+      "reasoning_es": "La foto muestra una fachada hist\u00f3rica terminada sin presencia de maquinaria, materiales, personal ni indicios de obra en curso. Todos los elementos arquitect\u00f3nicos est\u00e1n intactos y conservados, lo que confirma que el sitio no est\u00e1 bajo construcci\u00f3n ni remodelaci\u00f3n. No se requieren medidas de seguridad o coordinaci\u00f3n propias de obra en este momento.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A completed historic building facade with no visible construction activity\nCONFIDENCE: 95%\nREASONING: The image shows a finished architectural structure with no construction materials, tools, workers, or signs of active building/renovation work. It appears to be a preserved historical site or public building.",
+      "refined_reasoning": "The photograph depicts a fully finished historic fa\u00e7ade with no presence of construction equipment, materials, personnel, or any signs of ongoing work. All architectural elements appear intact and preserved, indicating that the site is not currently undergoing building or renovation activities. No construction\u2011related safety or coordination measures are required at this time."
+    },
+    "IMG_6607.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo of a person at a historic building",
+      "reasoning_en": "The photograph depicts a fully completed historic building with no visible construction activity\u2014no equipment, materials, or workers are present. The only subject is an individual posing, indicating the image is a personal snapshot rather than a work\u2011site record.",
+      "reasoning_es": "La fotograf\u00eda muestra un edificio hist\u00f3rico completamente terminado sin indicios de actividad constructiva: no hay maquinaria, materiales ni personal de obra visible. El \u00fanico sujeto es una persona posando, lo que indica que la imagen es una captura personal y no un registro de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo of a person at a historic building\nCONFIDENCE: 95%\nREASONING: The image shows a completed historic building with no construction activity, materials, or workers present, and the person appears to be posing for a personal photograph.",
+      "refined_reasoning": "The photograph depicts a fully completed historic building with no visible construction activity\u2014no equipment, materials, or workers are present. The only subject is an individual posing, indicating the image is a personal snapshot rather than a work\u2011site record."
+    },
+    "IMG_6609.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo (tourist/selfie in front of a historic building)",
+      "reasoning_en": "The image shows a completed historic fa\u00e7ade with a person standing on a balcony; there are no construction crews, equipment, or building materials visible. This indicates the scene is a personal or tourist photograph, not an active construction site.",
+      "reasoning_es": "La imagen muestra la fachada hist\u00f3rica terminada con una persona de pie en el balc\u00f3n; no se observan equipos, materiales ni operarios de obra. Esto indica que se trata de una foto personal o tur\u00edstica, no de una actividad de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (tourist/selfie in front of a historic building)\nCONFIDENCE: 95%\nREASONING: The image shows a person posing on a balcony of a finished historic building with no construction activity, materials, or workers present, indicating it is a personal photo.",
+      "refined_reasoning": "The image shows a completed historic fa\u00e7ade with a person standing on a balcony; there are no construction crews, equipment, or building materials visible. This indicates the scene is a personal or tourist photograph, not an active construction site."
+    },
+    "IMG_6610.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Personal photo (selfie)",
+      "reasoning_en": "The image captures a worker posing on a balcony of a historic building that is fully completed. There are no signs of active construction\u2014no materials, tools, scaffolding, or personnel engaged in building activities\u2014so the scene falls under the \u201cpersonal photos\u201d exclusion.",
+      "reasoning_es": "La foto muestra a una persona posando en el balc\u00f3n de un edificio hist\u00f3rico ya terminado. No se observan indicios de obra activa\u2014ni materiales, herramientas, andamios ni personal realizando trabajos de construcci\u00f3n\u2014por lo que la imagen corresponde a la categor\u00eda de \u201cfotos personales\u201d excluida.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (selfie) in front of a historic building\nCONFIDENCE: 100%\nREASONING: The image shows a person posing on a balcony of a completed historic building with no construction work, materials, tools, or activity present. It fits the \"personal photos\" exclusion category.",
+      "refined_reasoning": "The image captures a worker posing on a balcony of a historic building that is fully completed. There are no signs of active construction\u2014no materials, tools, scaffolding, or personnel engaged in building activities\u2014so the scene falls under the \u201cpersonal photos\u201d exclusion."
+    },
+    "IMG_6611.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Personal photo (selfie/portrait in front of a historic building)",
+      "reasoning_en": "The image shows an individual standing on the balcony of an existing historic building, with no construction equipment, materials, workers, or active work observed. Because there is no evidence of ongoing construction, the photo falls under the \u201cpersonal photo\u201d exclusion category.",
+      "reasoning_es": "La imagen muestra a una persona en el balc\u00f3n de un edificio hist\u00f3rico ya construido, sin equipos de obra, materiales, operarios ni actividad de construcci\u00f3n visible. Al no haber indicios de obra en curso, la foto se clasifica dentro de la categor\u00eda de \u201cfoto personal\u201d.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (selfie/portrait in front of a historic building)\nCONFIDENCE: 100%\nREASONING: The image shows a person posing on a balcony of a completed historic building with no visible construction activity, materials, or workers. It fits the \"personal photos\" exclusion category.",
+      "refined_reasoning": "The image shows an individual standing on the balcony of an existing historic building, with no construction equipment, materials, workers, or active work observed. Because there is no evidence of ongoing construction, the photo falls under the \u201cpersonal photo\u201d exclusion category."
+    },
+    "IMG_6612.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo (visitor posing at a historic building/landmark)",
+      "reasoning_en": "The image depicts a completed historic structure with no construction equipment, materials, or workers present. The sole subject is a visitor standing on a balcony, indicating the site is in operational use rather than an active work zone. Consequently, this photo is not related to construction activity.",
+      "reasoning_es": "La imagen muestra una estructura hist\u00f3rica terminada sin equipos de obra, materiales ni personal realizando trabajos. El \u00fanico sujeto es un visitante de pie en un balc\u00f3n, lo que indica que el sitio est\u00e1 en uso operativo y no en fase de construcci\u00f3n. Por lo tanto, no se trata de una foto relacionada con obra.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (visitor posing at a historic building/landmark)\nCONFIDENCE: 95%\nREASONING: The image shows a person posing on a balcony of a finished historic building with no construction activity, materials, or workers present, indicating it is a personal travel/visit photo.",
+      "refined_reasoning": "The image depicts a completed historic structure with no construction equipment, materials, or workers present. The sole subject is a visitor standing on a balcony, indicating the site is in operational use rather than an active work zone. Consequently, this photo is not related to construction activity."
+    },
+    "IMG_6613.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo (selfie/portrait of a person in front of a completed building)",
+      "reasoning_en": "The image depicts a fully completed historic structure with no visible construction activities, equipment, or materials present. A person is positioned in front of the building, indicating the shot is a personal portrait rather than a work\u2011site documentation. Therefore, it should be classified as non\u2011construction content.",
+      "reasoning_es": "La imagen muestra una estructura hist\u00f3rica totalmente terminada, sin actividades de obra, equipos o materiales de construcci\u00f3n visibles. Una persona est\u00e1 frente al edificio, lo que indica que se trata de un retrato personal y no de una documentaci\u00f3n de obra. Por lo tanto, se clasifica como contenido no relacionado con la construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo (selfie/portrait of a person in front of a completed building)\nCONFIDENCE: 95%\nREASONING: The image shows a finished historic building with no construction activity, materials, or tools, and features a person posing (indicating a personal photo rather than construction-related content).",
+      "refined_reasoning": "The image depicts a fully completed historic structure with no visible construction activities, equipment, or materials present. A person is positioned in front of the building, indicating the shot is a personal portrait rather than a work\u2011site documentation. Therefore, it should be classified as non\u2011construction content."
+    },
+    "IMG_6614.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Historical building (completed, no construction activity)",
+      "reasoning_en": "The photograph shows a fully completed historic structure with no visible construction materials, equipment, or personnel on site. All architectural elements\u2014including the fa\u00e7ade, roof, and surrounding area\u2014appear static and maintained, indicating the building is in service rather than under active construction.",
+      "reasoning_es": "La fotograf\u00eda muestra una estructura hist\u00f3rica completamente terminada sin indicios de materiales de construcci\u00f3n, equipos o personal en el sitio. Todos los elementos arquitect\u00f3nicos\u2014incluyendo la fachada, el techo y el entorno\u2014 aparecen est\u00e1ticos y conservados, lo que indica que el edificio est\u00e1 en uso y no bajo obra activa.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Historical building (completed structure with no construction activity)\nCONFIDENCE: 95%\nREASONING: The image shows a finished architectural structure with no visible construction materials, tools, or active work; it is a static, completed building likely serving as a historical or cultural site.",
+      "refined_reasoning": "The photograph shows a fully completed historic structure with no visible construction materials, equipment, or personnel on site. All architectural elements\u2014including the fa\u00e7ade, roof, and surrounding area\u2014appear static and maintained, indicating the building is in service rather than under active construction."
+    },
+    "IMG_6627.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo of people in a finished architectural landmark",
+      "reasoning_en": "The image depicts a fully completed interior of the Sagrada Fam\u00edlia with visitors present. No construction equipment, materials, or workers in personal protective equipment are visible, indicating the site is not active. Therefore, it should be classified as non\u2011construction.",
+      "reasoning_es": "La imagen muestra el interior totalmente terminado de la Sagrada Fam\u00edlia con visitantes presentes. No se observan equipos de obra, materiales de construcci\u00f3n ni operarios con equipos de protecci\u00f3n personal, lo que indica que el sitio no est\u00e1 activo. Por lo tanto, se clasifica como no construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo of people in a finished architectural landmark\nCONFIDENCE: 95%\nREASONING: The image shows a completed, ornate interior space with visitors, indicating it is a finished public building (Sagrada Fam\u00edlia), not a construction site or active work. No construction elements are present.",
+      "refined_reasoning": "The image depicts a fully completed interior of the Sagrada Fam\u00edlia with visitors present. No construction equipment, materials, or workers in personal protective equipment are visible, indicating the site is not active. Therefore, it should be classified as non\u2011construction."
+    },
+    "IMG_6670.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal photo of a finished room",
+      "reasoning_en": "The image depicts a fully completed interior with no visible construction elements such as tools, material piles, or active work zones. The presence of a person posing confirms this is a personal photograph rather than a construction site documentation.",
+      "reasoning_es": "La imagen muestra un interior totalmente terminado, sin elementos de obra visibles como herramientas, materiales o zonas de trabajo activas. La presencia de una persona posando confirma que se trata de una foto personal y no de una documentaci\u00f3n de obra.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal photo of a finished room with no visible construction work\nCONFIDENCE: 95%\nREASONING: The room appears fully completed with no signs of construction activity, tools, or materials, and the image depicts a person posing, which aligns with a personal photo rather than a construction-related context.",
+      "refined_reasoning": "The image depicts a fully completed interior with no visible construction elements such as tools, material piles, or active work zones. The presence of a person posing confirms this is a personal photograph rather than a construction site documentation."
+    },
+    "IMG_6671.JPG": {
+      "is_construction": true,
+      "confidence": 85.0,
+      "category": "Room under renovation",
+      "reasoning_en": "The image depicts an unfinished kitchen area with exposed cabinet frames, construction debris, and cleaning tools on site, indicating that renovation work is actively in progress. Although not a new build, the presence of incomplete installations and active materials confirms ongoing construction activity that requires supervision and safety monitoring.",
+      "reasoning_es": "La foto muestra una cocina incompleta con marcos de gabinetes expuestos, escombros de obra y herramientas de limpieza en el sitio, lo que indica que los trabajos de remodelaci\u00f3n est\u00e1n en marcha. Aunque no se trata de una nueva construcci\u00f3n, la presencia de instalaciones incompletas y materiales activos confirma una actividad de construcci\u00f3n en curso que requiere supervisi\u00f3n y control de seguridad.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Room under renovation (incomplete kitchen cabinetry, signs of activity)\nCONFIDENCE: 85%\nREASONING: The image shows an unfinished kitchen area with exposed cabinetry, cleaning tools, and signs of recent work, indicating a renovation project. While not active construction, it clearly depicts a space in the process of being built or updated.",
+      "refined_reasoning": "The image depicts an unfinished kitchen area with exposed cabinet frames, construction debris, and cleaning tools on site, indicating that renovation work is actively in progress. Although not a new build, the presence of incomplete installations and active materials confirms ongoing construction activity that requires supervision and safety monitoring."
+    },
+    "IMG_6672.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Urban street scene with commercial buildings and traffic",
+      "reasoning_en": "The photograph depicts a fully developed urban street with active commercial establishments, parked and moving vehicles, and pedestrians. No construction equipment, materials, signage, or workers are visible, indicating that no construction activities are underway at this location.",
+      "reasoning_es": "La fotograf\u00eda muestra una calle urbana ya desarrollada con establecimientos comerciales activos, veh\u00edculos estacionados y en movimiento, y peatones. No se observan equipos de construcci\u00f3n, materiales, se\u00f1alizaci\u00f3n ni trabajadores, lo que indica que no hay actividades de construcci\u00f3n en curso en este sitio.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Urban street scene with commercial buildings and traffic\nCONFIDENCE: 95%\nREASONING: The image shows a completed city street with established businesses, vehicles, and pedestrians; no construction activity, materials, or workers are visible.",
+      "refined_reasoning": "The photograph depicts a fully developed urban street with active commercial establishments, parked and moving vehicles, and pedestrians. No construction equipment, materials, signage, or workers are visible, indicating that no construction activities are underway at this location."
+    },
+    "IMG_6899.JPG": {
+      "is_construction": false,
+      "confidence": 95.0,
+      "category": "Personal portrait of two people in front of a historic building",
+      "reasoning_en": "The image captures a couple posed in front of a historic fa\u00e7ade with no construction equipment, materials, or site activity visible. Absence of safety barriers, workers, or any building operations confirms this is a personal portrait, not a construction environment.",
+      "reasoning_es": "La imagen muestra a una pareja frente a una fachada hist\u00f3rica sin equipos, materiales ni actividad de obra visible. La falta de barreras de seguridad, personal o cualquier operaci\u00f3n de construcci\u00f3n confirma que se trata de un retrato personal, no de un sitio de construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Personal portrait of two people in front of a historic building\nCONFIDENCE: 95%\nREASONING: The image shows a couple posing for a photo with no construction work, materials, or site activity visible; it is clearly a personal portrait rather than a construction-related scene.",
+      "refined_reasoning": "The image captures a couple posed in front of a historic fa\u00e7ade with no construction equipment, materials, or site activity visible. Absence of safety barriers, workers, or any building operations confirms this is a personal portrait, not a construction environment."
+    },
+    "IMG_7325.JPG": {
+      "is_construction": false,
+      "confidence": 99.0,
+      "category": "Staged indoor photo shoot",
+      "reasoning_en": "The image displays a fully finished interior with no construction tools, materials, or ongoing work visible. Lighting rigs and camera equipment dominate the scene, indicating a controlled photography setup rather than a job site. Consequently, there is no construction activity present.",
+      "reasoning_es": "La imagen muestra un interior completamente terminado sin herramientas, materiales ni trabajos de obra visibles. Los equipos de iluminaci\u00f3n y c\u00e1mara predominan, lo que indica un montaje fotogr\u00e1fico controlado y no un sitio de construcci\u00f3n. Por lo tanto, no hay actividad de construcci\u00f3n presente.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: A staged indoor photo shoot with a model and camera equipment\nCONFIDENCE: 99%\nREASONING: The image shows a fully decorated, finished room with no construction work, tools, or materials present; it depicts a professional photoshoot scenario.",
+      "refined_reasoning": "The image displays a fully finished interior with no construction tools, materials, or ongoing work visible. Lighting rigs and camera equipment dominate the scene, indicating a controlled photography setup rather than a job site. Consequently, there is no construction activity present."
+    },
+    "IMG_9793.JPG": {
+      "is_construction": false,
+      "confidence": 100.0,
+      "category": "Military personnel in a snowy outdoor setting",
+      "reasoning_en": "The photograph depicts armed individuals wearing military uniforms and carrying backpacks within a natural, snow\u2011covered landscape. No construction activities, equipment, materials, or work zones are visible, indicating the scene is unrelated to any building or site work.",
+      "reasoning_es": "La fotograf\u00eda muestra a personal armado con uniformes militares y mochilas en un entorno natural cubierto de nieve. No se observan actividades, equipos, materiales ni \u00e1reas de trabajo de construcci\u00f3n, lo que indica que la escena no est\u00e1 vinculada a labores de obra.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Military personnel in a snowy outdoor setting\nCONFIDENCE: 100%\nREASONING: The image shows armed individuals in military uniforms with backpacks in a natural, snowy landscape, with no construction work, materials, or sites present. This aligns with the \"not construction-related\" category of personal/military activity.",
+      "refined_reasoning": "The photograph depicts armed individuals wearing military uniforms and carrying backpacks within a natural, snow\u2011covered landscape. No construction activities, equipment, materials, or work zones are visible, indicating the scene is unrelated to any building or site work."
+    },
+    "Screenshot 2026-01-14 085507.png": {
+      "is_construction": false,
+      "confidence": 99.0,
+      "category": "Office/meeting screenshot",
+      "reasoning_en": "The image is a digital calendar entry displaying a scheduled Zoom meeting, with typical UI components such as date, time, and participant list. There are no visual elements indicating a construction site, equipment, materials, or work activities, so it is correctly classified as non\u2011construction.",
+      "reasoning_es": "La imagen muestra una entrada de calendario digital con una reuni\u00f3n programada en Zoom, incluyendo componentes habituales de la interfaz como fecha, hora y lista de participantes. No aparecen elementos visuales que indiquen obra, equipos, materiales o actividades de construcci\u00f3n, por lo que se clasifica correctamente como no\u2011construcci\u00f3n.",
+      "should_proceed": false,
+      "raw_vision_response": "CONSTRUCTION: NO\nCATEGORY: Office/meeting screenshot\nCONFIDENCE: 99%\nREASONING: The image displays a calendar event for a Zoom meeting, which falls under the \"Office/meeting screenshots\" category in the non-construction list. No construction elements or sites are present.",
+      "refined_reasoning": "The image is a digital calendar entry displaying a scheduled Zoom meeting, with typical UI components such as date, time, and participant list. There are no visual elements indicating a construction site, equipment, materials, or work activities, so it is correctly classified as non\u2011construction."
+    },
+    "finishedPaint.JPG": {
+      "is_construction": true,
+      "confidence": 95.0,
+      "category": "Room painting/renovation with tools and materials",
+      "reasoning_en": "The image clearly depicts active interior painting, showing paint cans, a roller tray, brushes, and a drop cloth protecting the floor. The presence and use of these supplies indicate that the room is currently undergoing a painting renovation, which is classified as construction work.",
+      "reasoning_es": "La imagen muestra claramente trabajo activo de pintura interior, con latas de pintura, una bandeja para rodillos, brochas y una lona protectora sobre el suelo. La presencia y el uso de estos materiales indican que la habitaci\u00f3n est\u00e1 en proceso de renovaci\u00f3n de pintura, lo cual se clasifica como obra de construcci\u00f3n.",
+      "should_proceed": true,
+      "raw_vision_response": "CONSTRUCTION: YES\nCATEGORY: Room painting/renovation with tools and materials\nCONFIDENCE: 95%\nREASONING: The image shows paint supplies (cans, roller tray, brush) and a drop cloth, indicating active painting work, which is a construction/renovation task. The room is in the process of being painted, not a staged or completed space.",
+      "refined_reasoning": "The image clearly depicts active interior painting, showing paint cans, a roller tray, brushes, and a drop cloth protecting the floor. The presence and use of these supplies indicate that the room is currently undergoing a painting renovation, which is classified as construction work."
+    }
+  }
+}

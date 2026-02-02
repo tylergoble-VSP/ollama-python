@@ -1,0 +1,33 @@
+# LuxtonPOC - CrossMod Task Verification System
+# Requirements for Luxton Capital & Clayton Homes POC
+#
+# This file lists all Python dependencies needed to run the
+# construction task verification system.
+#
+# Installation:
+#   python -m venv .venv
+#   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Note: Ollama must be installed separately and running locally
+# See: https://ollama.ai/download
+
+# Core ML/AI
+ollama>=0.4.0          # Local LLM inference (vision + reasoning models)
+
+# Image Processing
+Pillow>=10.0.0         # Image manipulation and display
+pillow-heif>=0.18.0    # HEIC/HEIF image format support
+
+# Data Handling
+dataclasses-json>=0.6.0  # JSON serialization for dataclasses (optional)
+
+# Jupyter/Notebook Support
+jupyter>=1.0.0         # Jupyter notebook environment
+ipykernel>=6.0.0       # Jupyter kernel
+ipython>=8.0.0         # Enhanced interactive Python
+
+# Development (optional)
+pytest>=7.0.0          # Testing framework
+black>=23.0.0          # Code formatting
+mypy>=1.0.0            # Type checking
